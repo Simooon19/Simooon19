@@ -1,25 +1,17 @@
-# Hi, I'm Simon 👋
+## Simon
 
-Builder in Sweden. I make small, fast, privacy-friendly web apps — tools that do one thing well, work offline, and don't track you.
+Svensk utvecklare. Jag bygger små webbappar, oftast för att jag själv vill att de ska finnas — gratis, utan spårning, och helst utan krångel.
 
-## Featured projects
+*(English: I build small web apps, mostly because I want them to exist. Free, no tracking, no fuss.)*
 
-**[🚄 Shinkansen Speed](https://simooon19.github.io/shinkansen-speed/)** — *how fast is your bullet train actually going?*
+**🚄 [Shinkansen Speed](https://simooon19.github.io/shinkansen-speed/)**
+Satt på Tōkaidō-linjen och undrade hur fort vi egentligen åkte, så jag byggde det här. Öppna på mobilen, tryck start, och se den klättra upp mot 285 km/h (med konfetti). Gratis PWA, 9 språk, global topplista.
 
-Live GPS speedometer as a free PWA: no install, works offline, 9 languages, auto-scaling gauge, milestone confetti at 285 km/h, and a global leaderboard. One self-contained HTML file, zero tracking.
+[![Shinkansen Speed](https://raw.githubusercontent.com/Simooon19/shinkansen-speed/main/promo/shinkansen-speed-promo.gif)](https://simooon19.github.io/shinkansen-speed/)
 
-**[Try it →](https://simooon19.github.io/shinkansen-speed/)** · [Repo](https://github.com/Simooon19/shinkansen-speed)
+**🕊️ [Minneslund](https://github.com/Simooon19/eternal-capsule-web)**
+NFC-aktiverade digitala minnessidor för begravningsbyråer.
 
-[![Shinkansen Speed — live demo](https://raw.githubusercontent.com/Simooon19/shinkansen-speed/main/promo/shinkansen-speed-promo.gif)](https://simooon19.github.io/shinkansen-speed/)
+Just nu mest pyssel med lokal AI (RAG, finjustering av små modeller på ett enda GPU) och lite lagning av gamla sidoprojekt.
 
-**[🕊️ Minneslund](https://github.com/Simooon19/eternal-capsule-web)** — NFC-activated digital memorial pages for modern funeral homes.
-
-## What I'm into
-
-- Progressive web apps that feel native
-- Local-first AI tooling — RAG and small-model fine-tuning on a single GPU
-- Travel & transport utilities (some of them built *on* the Tōkaidō Shinkansen)
-
-## Stack I reach for
-
-TypeScript · Next.js · Python · Supabase · Vercel · GitHub Pages
+TypeScript, Next.js, Python, Supabase — vad som än råkar finnas på maskinen.
